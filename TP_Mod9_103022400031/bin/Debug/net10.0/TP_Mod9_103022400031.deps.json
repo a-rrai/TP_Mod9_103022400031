@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "TP_Mod9_103022400031/1.0.0": {
+        "runtime": {
+          "TP_Mod9_103022400031.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "TP_Mod9_103022400031/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
