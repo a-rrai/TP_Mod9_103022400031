@@ -2,23 +2,6 @@
 using System.IO;
 using System.Text.Json;
 
-public class Config
-{
-    public string satuan_suhu { get; set; }
-    public int batas_hari_demam { get; set; }
-    public string pesan_ditolak { get; set; }
-    public string pesan_diterima { get; set; }
-
-    public Config() { }
-
-    public Config(string satuan, int batas, string ditolak, string diterima)
-    {
-        satuan_suhu = satuan;
-        batas_hari_demam = batas;
-        pesan_ditolak = ditolak;
-        pesan_diterima = diterima;
-    }
-}
 public class CovidConfig
 {
     public Config config;
@@ -56,8 +39,16 @@ public class CovidConfig
     }
 
     public void UbahSatuan()
-    {
-        config.satuan_suhu = config.satuan_suhu == "celcius" ? "fahrenheit" : "celcius";
+    { 
+        if (config.satuan_suhu == "celcius")
+        {
+            config.satuan_suhu = "fahrenheit";
+        }
+        else
+        {
+            config.satuan_suhu = "celcius";
+        }
+
         WriteConfig();
     }
 }
